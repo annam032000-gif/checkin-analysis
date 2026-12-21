@@ -12,7 +12,7 @@
 - *Zettelkasten at `D` or above:* held. Three `f` (Wed–Fri), on visit days. Pull 1–3, engagement 5–7, recharge 5–6, initiation 3–4: fully restored on every axis.
 - *Open-question maths continuing:* yes, mostly inside the visit (discussions). One `d` outside it, strongly draining (2).
 - *Irritability passing with the cycle:* yes. Only a few instances triggered by specific things going wrong, no constant underlying state. Supports the cycle as last week's driver.
-- *Agitation options tried:* not reported.
+- *Agitation options tried:* not tried; agitation was not a significant problem this week. The gap stays untested.
 - *Admin:* eased from 2 to 3 on recharge.
 - *Kitchen:* emptied except Tue and Fri.
 - *Saturday Aris carrying recovery:* Aris `f`, but the day was the presents trip.
@@ -80,4 +80,4 @@
 - Pull/aversion column reconstructed after a partial reversal; lower confidence. The criteria line now heads the template to prevent this.
 - Maths rows exclude work done inside the visit, so they understate maths done this week.
 - Derived net not computed. A strong but cheap-format drain (the visit, five days) against a broad, healthy routine: probably positive, but the weighting is still uncalibrated beyond one instance.
-- Open: whether any agitation options were tried.
+- Agitation options remain untested (not needed this week); carry the watch item forward to the next irritable stretch.
