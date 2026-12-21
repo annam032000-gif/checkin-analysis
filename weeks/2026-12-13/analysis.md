@@ -1,0 +1,82 @@
+### Analysis — week of 13–19 Dec 2026
+
+*Third entry. Drafted, corrected by Jack, rewritten. Corrections: the pull/aversion column was partly entered reversed (fixed in the grid; the draft's "zettelkasten aversive-but-recharging" reading is withdrawn); irritability did pass with the cycle; the Bucharest stay added to re-evaluation and watch. Items marked "inferred" were not confirmed or corrected; treat them as open.*
+
+*Scale 1–7. Logged a day late with travel displacing recall: day positions are partly guesses where the count was known, so counts are more reliable than positions. The pull/aversion column is lower-confidence (see grid).*
+
+**Comparison point.** Third week after the long crash. Week 1 (29 Nov) was the first improvement; week 2 (6 Dec) was productive recovery under cycle-linked irritability. This week: a five-day collaborator visit with uncertain format, and the last week before Christmas travel.
+
+**The week.** The visit set the shape, and it was cheaper than feared. The write-up reached "otherwise complete". Sleep was shortened on purpose to be rested for the visit.
+
+**Last week's watch items.**
+- *Zettelkasten at `D` or above:* held. Three `f` (Wed–Fri), on visit days. Pull 1–3, engagement 5–7, recharge 5–6, initiation 3–4: fully restored on every axis.
+- *Open-question maths continuing:* yes, mostly inside the visit (discussions). One `d` outside it, strongly draining (2).
+- *Irritability passing with the cycle:* yes. Only a few instances triggered by specific things going wrong, no constant underlying state. Supports the cycle as last week's driver.
+- *Agitation options tried:* not reported.
+- *Admin:* eased from 2 to 3 on recharge.
+- *Kitchen:* emptied except Tue and Fri.
+- *Saturday Aris carrying recovery:* Aris `f`, but the day was the presents trip.
+
+**Validation.** The plan named the visit as the main uncertainty; it cost less than feared. The write-up target ("Phase 1 closed, rework proof done or dropped") was met by dropping the proof. The drop-order went as written: the rework proof (item 3) went and nothing above it had to. The presents trip still happened.
+
+**Held.** Zettelkasten, jellyfish (six `f`), podcasts (six `f`), cooking (most days), room maintenance (four `f`), fiction reading (four `f`). The Method ran every day, shortened on five (reading 3).
+
+**Gave.** Writing-up ran only Mon–Tue, by which point everything major was done. Solo open-question maths: one day. Fiction discussions: absent. Both family calls cut short by circumstances (`x`), so not a capacity signal.
+
+**Readings.**
+
+1. *The pre-committed drop held.* The rework proof was dropped, not chased; the rest closed by Tuesday. The "NEEDS to be finished" override did not fire. **Inferred:** because the drop was decided in advance.
+
+2. *The visit was cheap because of its format.* With the advisor away it became two people reading in silence and commenting occasionally: little real-time parsing. The headphones accommodation removed the sensory channel (laptop hum). Still draining (2–3) but mild pull (3). Complexity 2–7 shows the row holds two activities, parallel reading and discussion. **Relevant for spring 2027**, when the visiting colleague comes roughly daily: with the advisor present the format becomes a three-way discussion, cheaper than large groups but still real-time.
+
+3. *The Method was shortened to protect sleep, not by the threshold.* `d` on five days, scaffolding intact, only the activity scoring skipped. Recharge fell from 4 to 3; aversion about unchanged (3–4). **Inferred:** the meditative scoring part carries some of the Method's recharge. Format note: under a conditional plan ("shorter if starting after X"), `d` means the fallback branch was used. Record that in Notes, as this week.
+
+4. *Sleep traded for visit readiness:* a little under 8 hours, against 9 aimed for in earlier weeks, which Jack suspects it generally needs. Quality fine. Affordable for a week.
+
+5. *Kitchen occupancy: fourth instance, consistent.* Kitchen mostly empty → cooking recharge 5 (from 3), aversion 4–5 (from 6), initiation 2–3. Promoted to confirmed (see Patterns). Tuesday reads `f` though the kitchen was occupied; day positions are soft this week.
+
+6. *Fiction reading came back:* `f` on four days, engagement 4–5, recharge 5, pull 3–4, up from neutral deliberate `D` last week. **Open:** same book or a new one, which decides between a state change and a content change.
+
+7. *Jellyfish back at full use* (six `f`, recharge 4–6, pull 1–3). With the irritability gone, the remaining load was exhaustion-type (the visit), which is what the cams suit. **Inferred, with a mechanism:** fits Jack's earlier statement that the cams help much less with irritability than with exhaustion.
+
+8. *Solo open-question maths was strongly draining (2)* on its one day. The visit already carried the open-question channel; solo work on top of it was costly.
+
+9. *The trip was strongly draining (2)*, stimulation 5–6, complexity 6, as expected for pre-Christmas shops. Contained to Saturday as planned.
+
+10. *Self-generated system-building mid-visit:* the maths zettel-eval skill reworked on the spot (analysis `u` Tue, `f` Wed). Reads as spare capacity.
+
+**Restorative candidates.**
+- *Floor tier:* jellyfish (recharge 4–6, initiation 1, pull 1–3), music (5–6, 1–2, 2–3), podcasts (5, 2–3, pull 3).
+- *Payback tier:* zettelkasten (recharge 5–6, initiation 3–4, pull 1–3), now close to the floor tier in accessibility. Cooking with an empty kitchen (5, 2–3, 4–5). Reading theory (3–5, 6, 3–5).
+- *High-meaning tier:* fiction reading, accessible this week (recharge 5, initiation 2–3).
+
+**Most draining.** Solo open-question maths (2), the trip (2), the visit (2–3). A band at 3: admin, the Method, room maintenance, writing-up.
+
+**Conflicts across scales.**
+- *Visit: mild pull (3) with drain 2–3.* The reverse of aversive-but-recharging: anticipation underpredicting cost. Mild, but this is the shape of the masking case and worth watching in spring, when the visits become routine.
+- *Visit complexity 2–7:* the row lumps reading and discussion. Split it if visits recur.
+- *Room maintenance: aversion 5 with drain 3*; ordinary.
+
+**Routine re-evaluation.** Not indicated. Two things to note, neither a signal: (a) Jack is staying with family in Bucharest from 21 Dec to about the end of December, so the routine will not run as usual. That is the environment, not evidence about the routine, and those weeks must not be read against normal ones. (b) Spring 2027 (no teaching, near-daily collaboration with the visiting colleague) is a structural change that will clear the bar at the start of term. That is when to rebuild the obligation categories and split the visit row.
+
+**Watch.**
+- *20–26 Dec and 27 Dec–2 Jan (Bucharest):* needs its own row set built around what can run away from home; otherwise most rows read `np` and look like a crash. Watch delayed travel cost Mon–Tue, sleep length, family as ambient load (social and sensory separately), and which parts of the Method and zettelkasten survive away from their usual cues.
+- *Write-up:* the otherwise-complete version going to the advisor.
+- *Conference invite* (looked at Sun 20 Dec): for planning; relevant to the postdoc/conference deferral.
+- *Re-entry week in January:* return plus spring term. Set the new frame there.
+
+**Patterns.**
+- *Confirmed:* kitchen occupancy drives cooking's sign. Sep 2026 (first release-mechanism target as the kitchen filled); 29 Nov–5 Dec (empty, recharge ≈5.5 on 1–7); 6–12 Dec (occupied Thu–Fri, recharge 3, aversion 6; cycle confound); 13–19 Dec (mostly empty, recharge 5, aversion 4–5, initiation 2–3). Four instances, none contradicting. Prediction carried: cooking degrades when the kitchen refills in January unless timed to quiet hours.
+- *Tentative:* recharge on task rows depends on smooth execution (admin and cooking, two weeks).
+- *Tentative:* the exhaustion floor tier doesn't serve agitation (6 Dec, Jack's account; consistent with 13 Dec, when irritability passed and the cams returned to full).
+- *Tentative:* Sundays run as recovery/enjoyment blocks; Saturdays as social recovery with Aris (two weeks; this Saturday was the trip).
+- *Tentative, new:* a pre-committed drop with a defined budget lets a "NEEDS to be finished" item be dropped (one instance: the rework proof).
+- *Rejected (from last week):* aversive-but-recharging as a stable property of admin/cooking/writing-up/analysis.
+- *Withdrawn from the draft:* zettelkasten as aversive-but-recharging (data-entry reversal).
+
+**Confidence and limitations.**
+- Recall lower than previous weeks: `?` 3 (all Sunday), plus guessed day positions. Counts more reliable than positions; day-level readings (e.g. cooking on the occupied Tuesday) are weak.
+- Pull/aversion column reconstructed after a partial reversal; lower confidence. The criteria line now heads the template to prevent this.
+- Maths rows exclude work done inside the visit, so they understate maths done this week.
+- Derived net not computed. A strong but cheap-format drain (the visit, five days) against a broad, healthy routine: probably positive, but the weighting is still uncalibrated beyond one instance.
+- Open: readings 1, 3 and 6; whether any agitation options were tried.
