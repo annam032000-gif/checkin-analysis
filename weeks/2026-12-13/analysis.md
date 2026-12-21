@@ -76,7 +76,7 @@
 - *Withdrawn from the draft:* zettelkasten as aversive-but-recharging (data-entry reversal).
 
 **Confidence and limitations.**
-- Recall lower than previous weeks: `?` 3 (all Sunday), plus guessed day positions. Counts more reliable than positions; day-level readings (e.g. cooking on the occupied Tuesday) are weak.
+- Recall lower than previous weeks: `?` 3 (all Sunday), plus guessed day positions. Counts more reliable than positions; day-level readings (e.g. cooking on the occupied Tuesday) are weak. Jack attributes this to the circumstances of the write-up (a day late, piecemeal, displaced by travel), not to the week: consistent with all `?` sitting at position 1, the day furthest from write-up, rather than in a mid-week column. So don't read it as poor memory formation during the visit. The partial pull/aversion reversal has the same circumstantial cause.
 - Pull/aversion column reconstructed after a partial reversal; lower confidence. The criteria line now heads the template to prevent this.
 - Maths rows exclude work done inside the visit, so they understate maths done this week.
 - Derived net not computed. A strong but cheap-format drain (the visit, five days) against a broad, healthy routine: probably positive, but the weighting is still uncalibrated beyond one instance.
