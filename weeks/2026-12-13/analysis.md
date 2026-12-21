@@ -1,6 +1,6 @@
 ### Analysis — week of 13–19 Dec 2026
 
-*Third entry. Drafted, corrected by Jack, rewritten. Corrections: the pull/aversion column was partly entered reversed (fixed in the grid; the draft's "zettelkasten aversive-but-recharging" reading is withdrawn); irritability did pass with the cycle; the Bucharest stay added to re-evaluation and watch. Items marked "inferred" were not confirmed or corrected; treat them as open.*
+*Third entry. Drafted, corrected by Jack, rewritten. Corrections: the pull/aversion column was partly entered reversed (fixed in the grid; the draft's "zettelkasten aversive-but-recharging" reading is withdrawn); irritability did pass with the cycle; the Bucharest stay added to re-evaluation and watch; the near-daily visit is the first week of January, not the whole spring. Items marked "inferred" were not confirmed or corrected; treat them as open.*
 
 *Scale 1–7. Logged a day late with travel displacing recall: day positions are partly guesses where the count was known, so counts are more reliable than positions. The pull/aversion column is lower-confidence (see grid).*
 
@@ -27,7 +27,7 @@
 
 1. *The pre-committed drop held.* The rework proof was dropped, not chased; the rest closed by Tuesday. The "NEEDS to be finished" override did not fire. **Inferred:** because the drop was decided in advance.
 
-2. *The visit was cheap because of its format.* With the advisor away it became two people reading in silence and commenting occasionally: little real-time parsing. The headphones accommodation removed the sensory channel (laptop hum). Still draining (2–3) but mild pull (3). Complexity 2–7 shows the row holds two activities, parallel reading and discussion. **Relevant for spring 2027**, when the visiting colleague comes roughly daily: with the advisor present the format becomes a three-way discussion, cheaper than large groups but still real-time.
+2. *The visit was cheap because of its format.* With the advisor away it became two people reading in silence and commenting occasionally: little real-time parsing. The headphones accommodation removed the sensory channel (laptop hum). Still draining (2–3) but mild pull (3). Complexity 2–7 shows the row holds two activities, parallel reading and discussion. **Relevant for the first week of January 2027**, when the advisor's visiting colleague comes and Jack works with him roughly daily: with the advisor present the format becomes a three-way discussion, cheaper than large groups but still real-time. That week is also the return from Bucharest, so delayed travel cost lands inside it.
 
 3. *The Method was shortened to protect sleep, not by the threshold.* `d` on five days, scaffolding intact, only the activity scoring skipped. Recharge fell from 4 to 3; aversion about unchanged (3–4). **Inferred:** the meditative scoring part carries some of the Method's recharge. Format note: under a conditional plan ("shorter if starting after X"), `d` means the fallback branch was used. Record that in Notes, as this week.
 
@@ -53,17 +53,17 @@
 **Most draining.** Solo open-question maths (2), the trip (2), the visit (2–3). A band at 3: admin, the Method, room maintenance, writing-up.
 
 **Conflicts across scales.**
-- *Visit: mild pull (3) with drain 2–3.* The reverse of aversive-but-recharging: anticipation underpredicting cost. Mild, but this is the shape of the masking case and worth watching in spring, when the visits become routine.
+- *Visit: mild pull (3) with drain 2–3.* The reverse of aversive-but-recharging: anticipation underpredicting cost. Mild, but this is the shape of the masking case and worth watching in the first week of January, when sessions run roughly daily.
 - *Visit complexity 2–7:* the row lumps reading and discussion. Split it if visits recur.
 - *Room maintenance: aversion 5 with drain 3*; ordinary.
 
-**Routine re-evaluation.** Not indicated. Two things to note, neither a signal: (a) Jack is staying with family in Bucharest from 21 Dec to about the end of December, so the routine will not run as usual. That is the environment, not evidence about the routine, and those weeks must not be read against normal ones. (b) Spring 2027 (no teaching, near-daily collaboration with the visiting colleague) is a structural change that will clear the bar at the start of term. That is when to rebuild the obligation categories and split the visit row.
+**Routine re-evaluation.** Not indicated. Two things to note, neither a signal: (a) Jack is staying with family in Bucharest from 21 Dec to about the end of December, so the routine will not run as usual. That is the environment, not evidence about the routine, and those weeks must not be read against normal ones. (b) The first week of January brings near-daily collaboration with the advisor's visiting colleague, right after the return from Bucharest, and the spring term (no teaching) follows. The new term is a structural change that will clear the bar at its start: that is when to rebuild the obligation categories. Split the visit row before the January visit.
 
 **Watch.**
 - *20–26 Dec and 27 Dec–2 Jan (Bucharest):* needs its own row set built around what can run away from home; otherwise most rows read `np` and look like a crash. Watch delayed travel cost Mon–Tue, sleep length, family as ambient load (social and sensory separately), and which parts of the Method and zettelkasten survive away from their usual cues.
 - *Write-up:* the otherwise-complete version going to the advisor.
 - *Conference invite* (looked at Sun 20 Dec): for planning; relevant to the postdoc/conference deferral.
-- *Re-entry week in January:* return plus spring term. Set the new frame there.
+- *First week of January:* return from Bucharest straight into the near-daily visit. Delayed travel cost lands in the visit week; plan it before leaving Bucharest, not on arrival.
 
 **Patterns.**
 - *Confirmed:* kitchen occupancy drives cooking's sign. Sep 2026 (first release-mechanism target as the kitchen filled); 29 Nov–5 Dec (empty, recharge ≈5.5 on 1–7); 6–12 Dec (occupied Thu–Fri, recharge 3, aversion 6; cycle confound); 13–19 Dec (mostly empty, recharge 5, aversion 4–5, initiation 2–3). Four instances, none contradicting. Prediction carried: cooking degrades when the kitchen refills in January unless timed to quiet hours.
