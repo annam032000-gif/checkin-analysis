@@ -35,7 +35,7 @@
 
 5. *Kitchen occupancy: fourth instance, consistent.* Kitchen mostly empty → cooking recharge 5 (from 3), aversion 4–5 (from 6), initiation 2–3. Promoted to confirmed (see Patterns). Tuesday reads `f` though the kitchen was occupied; day positions are soft this week.
 
-6. *Fiction reading came back:* `f` on four days, engagement 4–5, recharge 5, pull 3–4, up from neutral deliberate `D` last week. **Open:** same book or a new one, which decides between a state change and a content change.
+6. *Fiction reading came back, and it was a content change.* Monday finished last week's unhooking book; a new book started after that (from Wed: `f d f`). Engagement 4–5, recharge 5, pull 3–4, up from neutral deliberate `D` last week; the ratings mix both books. The gap between books was one day (`np` Tue), so finishing did not drop access to near zero as the sawtooth model would predict. **Inferred:** the sawtooth drop applies after a book that hooked; finishing a weak one removes a drag rather than ending a pull.
 
 7. *Jellyfish back at full use* (six `f`, recharge 4–6, pull 1–3). With the irritability gone, the remaining load was exhaustion-type (the visit), which is what the cams suit. **Inferred, with a mechanism:** fits Jack's earlier statement that the cams help much less with irritability than with exhaustion.
 
@@ -70,6 +70,7 @@
 - *Tentative:* recharge on task rows depends on smooth execution (admin and cooking, two weeks).
 - *Tentative:* the exhaustion floor tier doesn't serve agitation (6 Dec, Jack's account; consistent with 13 Dec, when irritability passed and the cams returned to full).
 - *Tentative:* Sundays run as recovery/enjoyment blocks; Saturdays as social recovery with Aris (two weeks; this Saturday was the trip).
+- *Tentative, new:* the fiction sawtooth (access near zero after finishing a book) applies after a hooking book, not a weak one (one instance: 14–16 Dec, one-day gap).
 - *Tentative, new:* a pre-committed drop with a defined budget lets a "NEEDS to be finished" item be dropped (one instance: the rework proof).
 - *Rejected (from last week):* aversive-but-recharging as a stable property of admin/cooking/writing-up/analysis.
 - *Withdrawn from the draft:* zettelkasten as aversive-but-recharging (data-entry reversal).
@@ -79,4 +80,4 @@
 - Pull/aversion column reconstructed after a partial reversal; lower confidence. The criteria line now heads the template to prevent this.
 - Maths rows exclude work done inside the visit, so they understate maths done this week.
 - Derived net not computed. A strong but cheap-format drain (the visit, five days) against a broad, healthy routine: probably positive, but the weighting is still uncalibrated beyond one instance.
-- Open: readings 1, 3 and 6; whether any agitation options were tried.
+- Open: readings 1 and 3; whether any agitation options were tried.
